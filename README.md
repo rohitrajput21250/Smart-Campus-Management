@@ -1,1 +1,6 @@
-there is attendence branch and library module where twio developer is working on this module createaseparte branches commit changes raise two pull request review code and mergeapproved chnagesinto main branch . a criticalk attendce calcualtion bug is discoveres create a deatiled issue assign labels and milestone implelemt the fix in as separte branch and submit a pull request using automatic issue closing keyword
+This is a Smart campus management system consiusting attenbdce managemenbt librarymanagemet andonline food oreeding modules
+
+herewe areusing agile [ratices to plan activites ,
+manage resources
+track progress
+maintain quality
